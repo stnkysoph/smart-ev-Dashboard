@@ -1,0 +1,27 @@
+{
+  "tires": [
+    34,
+    34,
+    33,
+    34
+  ],
+  "rain_mode": true,
+  "blind_spot": true,
+  "brake_health": 96,
+  "auto_defog": true,
+  "temp": 23.5,
+  "fan_level": 4,
+  "front_defog": true,
+  "rear_defog": false,
+  "max_ac": false,
+  "auto_climate": false,
+  "air_purifier": true,
+  "aqi": 12,
+  "remaining_km": 182,
+  "battery": 45,
+  "est_range": 315,
+  "emergency_defog": false,
+  "hazards": false,
+  "audio_muted": true,
+  "updated_at": "20-12-2026 20:03:56"
+}
